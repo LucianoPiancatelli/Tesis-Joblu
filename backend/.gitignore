@@ -26,3 +26,7 @@ dist-ssr
 .env
 .cache
 uploads
+
+# Logs generados en runtime
+access_logs.txt
+error_logs.txt

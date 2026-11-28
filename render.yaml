@@ -1,0 +1,20 @@
+# Blueprint de Render: crea el backend de Joblu automáticamente.
+# En Render: New → Blueprint → elegir este repositorio.
+services:
+  - type: web
+    name: joblu-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGODB_URI
+        sync: false        # Render la pide al crear el servicio
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: FRONTEND_URL
+        sync: false        # URL de Vercel, ej: https://joblu.vercel.app
+      - key: JWT_SECRET
+        generateValue: true  # Render genera una clave segura sola

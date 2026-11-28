@@ -78,6 +78,9 @@ app.set("trust proxy", 1);
 // ==========================================
 // 📡 RUTAS
 // ==========================================
+// Chequeo de salud para el hosting (Render)
+app.get("/api/health", (req, res) => res.json({ ok: true }));
+
 app.use("/api/auth", authRoutes);
 app.use("/api/user", userRoutes);
 
