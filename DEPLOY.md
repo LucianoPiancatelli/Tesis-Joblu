@@ -26,7 +26,7 @@ Seguí los pasos en este orden.
 2. Elegí **New → Blueprint** y seleccioná el repositorio `Tesis-Joblu` y la rama `main`.
 3. Render lee `render.yaml` y te pide estas variables:
    - `MONGODB_URI`: la URI del paso 1.
-   - `OPENAI_API_KEY`: tu clave de OpenAI.
+   - `AI_API_KEY`: tu clave de Google Gemini, que sacás gratis en https://aistudio.google.com/apikey.
    - `FRONTEND_URL`: por ahora poné `http://localhost:5173`. La cambiás en el paso 4.
    - `JWT_SECRET` no se pide porque Render la genera solo.
 4. Elegí **Apply** y esperá a que termine el deploy, que tarda unos minutos porque descarga Chrome.
