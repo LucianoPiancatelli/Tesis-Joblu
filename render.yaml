@@ -15,9 +15,9 @@ services:
       - key: AI_API_KEY
         sync: false        # API key del proveedor de IA (ej: Google Gemini)
       - key: AI_BASE_URL
-        value: https://generativelanguage.googleapis.com/v1beta/openai/
+        value: https://generativelanguage.googleapis.com/v1beta/openai
       - key: AI_MODEL
-        value: gemini-2.5-flash
+        value: gemini-flash-lite-latest
       - key: FRONTEND_URL
         sync: false        # URL de Vercel, ej: https://joblu.vercel.app
       - key: JWT_SECRET
